@@ -114,6 +114,9 @@ _choose one_ of the following submodule-cloning techniques:
 > git pull && git submodule update --init --recursive
 > ```
 
+[cloning]: https://docs.github.com/repositories/creating-and-managing-repositories/cloning-a-repository
+[forking]: https://docs.github.com/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
+
 ## Set up your local environment and serve changes
 
 Before you continue setting up the site infrastructure,
@@ -281,14 +284,3 @@ you can build a full version and upload it to Firebase.
 4. Navigate to your PR on GitHub and include the link of the staged version.
    Do consider adding a reference to the commit you staged,
    so that reviewers know if any further changes have been made.
-
-
-[Build Status SVG]: https://github.com/dart-lang/site-www/workflows/build/badge.svg
-[OpenSSF Scorecard SVG]: https://api.securityscorecards.dev/projects/github.com/dart-lang/site-www/badge
-[Scorecard Results]: https://deps.dev/project/github/dart-lang%2Fsite-www
-[cloning]: https://docs.github.com/repositories/creating-and-managing-repositories/cloning-a-repository
-[Eleventy]: https://www.11ty.dev/
-[Firebase]: https://firebase.google.com/
-[forking]: https://docs.github.com/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
-[Repo on GitHub Actions]: https://github.com/dart-lang/site-www/actions?query=workflow%3Abuild+branch%3Amain
-
