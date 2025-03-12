@@ -13,4 +13,3 @@ The following table contains a list of primary contacts for discussing the impac
 | grok                          | @davidmorgan, @chngsprk |
 | dartdoc                       | @keertip                |
 | dartpad                       | @RedBrogdon             |
-| site-www                      | @antfitch               |
